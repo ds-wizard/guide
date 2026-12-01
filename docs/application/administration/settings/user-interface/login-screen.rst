@@ -2,7 +2,7 @@ Login Screen
 ************
 
 The Login Screen settings control information and announcements shown before people sign in.
-Use :guilabel:`Login Info` for text next to the sign-in form and :guilabel:`Sidebar Login Info` for text underneath it. Both support Markdown. Announcements on this page are visible before sign-in, so include only information suitable for everyone visiting the instance.
+Use :guilabel:`Login Info` for text next to the sign-in form and :guilabel:`Sidebar Login Info` for text underneath it. Announcements on this page are visible before sign-in, so include only information suitable for everyone visiting the instance.
 
 Dashboard announcements and custom menu links are configured separately under :doc:`/application/administration/settings/user-interface/dashboard-and-login-screen`.
 
@@ -23,7 +23,7 @@ Dashboard announcements and custom menu links are configured separately under :d
 Login information
 =================
 
-Use **Login Info** to explain who the instance is for, how people should sign in, or which external identity provider they should choose. **Sidebar Login Info** adds a separate message beneath the sign-in form. Both fields support Markdown.
+Use **Login Info** to explain who the instance is for, how people should sign in, or which external identity provider they should choose. **Sidebar Login Info** adds a separate message beneath the sign-in form. Use Markdown or HTML in each field. If the field contains an HTML tag, DSW treats the whole field as HTML. Use :guilabel:`Preview` to check the result before saving.
 
 Login announcements
 ===================
