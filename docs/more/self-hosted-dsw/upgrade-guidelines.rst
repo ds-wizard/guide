@@ -49,11 +49,7 @@ Apply the relevant version-specific steps in order. Stop the document worker and
 5.0.X to 5.1.X
 --------------
 
-Follow the server-first upgrade steps above. Use 5.1-compatible versions of the server, client, document worker and mailer. The server applies the database migration for Project version history on startup. Wait for it to finish before starting the other components.
-
-If an API integration reads project events and validates their types, update it to accept the new ``DeleteItemEvent`` type.
-
-After upgrading, delete an item from a List Question in a test project and check that the deletion appears in :doc:`Project version history </application/projects/list/detail/questionnaire>`. Generate a document with an existing template to check the document worker.
+*(nothing)*
 
 .. _upgrade-5-0:
 
