@@ -324,10 +324,16 @@ Editor Notes
 Besides comments there are also editor notes which work the same way as comments but they are visible only to project editors and owners. We can use editor notes for internal communication with our team while working on the DMP and then comments to gather the feedback from supervisor or reviewer.
 
 
+Saving Changes
+==============
+
+If the connection drops while we work, DSW tries to reconnect and resend changes that are still waiting to be saved. Check the saving indicator before leaving the page. If it says :guilabel:`Changes not saved`, use :guilabel:`Save now` and wait for confirmation.
+
+
 Version History
 ===============
 
-When we open the :guilabel:`Version history` tab from the questionnaire menu bar we can see the list of all the changes that happened in that questionnaire. Changes are grouped by month and day, showing who made each change and when.
+When we open the :guilabel:`Version history` tab from the questionnaire menu bar we can see the list of all the changes that happened in that questionnaire. Changes are grouped by month and day, showing who made each change and when. When we delete an item from a List Question, the deletion appears as a separate entry.
 
 .. figure:: /_static/screenshots/5.0/project-history.png
     :figclass: guide-screenshot

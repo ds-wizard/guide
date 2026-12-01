@@ -6,6 +6,8 @@ A document template editor allows us to edit both configuration and all files of
 We can also :doc:`Publish </application/document-templates/editors/detail/publish>` the document template using the :guilabel:`Publish` button in the top right corner.
 
 
+We can rename the Document Template Editor from the page title. Click the name at the top of the page, enter a new name, and press :kbd:`Enter` or click outside the field to save. Press :kbd:`Esc` to cancel.
+
 .. figure:: /_static/screenshots/5.0/dt-editor.png
     :figclass: guide-screenshot
     :alt: Document Template Editor in DSW 5.0
