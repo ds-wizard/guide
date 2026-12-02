@@ -1,9 +1,7 @@
 Features
 ********
 
-Use :guilabel:`Settings` → :guilabel:`Features` to enable optional features, such as tours and the AI Assistant where its service is configured.
-
-The AI Assistant provides help with using the application. Enabling a feature does not change users' role permissions.
+Use :guilabel:`Settings` → :guilabel:`Features` to turn guided tours on or off.
 
 
 .. figure:: /_static/screenshots/5.0/settings-features.png
