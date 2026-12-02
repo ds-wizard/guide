@@ -44,6 +44,13 @@ Upgrade process
 
 Apply the relevant version-specific steps in order. Stop the document worker and mailer before starting the upgraded server.
 
+.. _upgrade-5-1:
+
+5.0.X to 5.1.X
+--------------
+
+*(nothing)*
+
 .. _upgrade-5-0:
 
 4.35.X to 5.0.X

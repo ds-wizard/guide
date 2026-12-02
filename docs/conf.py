@@ -22,7 +22,7 @@ copyright = '2018 - 2026, DSW Team'
 author = 'DSW Team'
 
 # The full version, including alpha/beta/rc tags
-version = release = '5.0'
+version = release = '5.1'
 
 # Keep the mobile header readable at narrow widths.
 html_title = f'DSW {release} Guide'

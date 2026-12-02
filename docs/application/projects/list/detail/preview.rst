@@ -7,7 +7,7 @@ We can see how the generated document looks in the :guilabel:`Preview` tab.
 
 .. figure:: /_static/screenshots/5.0/project-preview.png
     :figclass: guide-screenshot
-    :alt: Project preview in DSW 5.0
+    :alt: Project Preview tab showing the title of the generated document.
     :width: 760
 
     Project preview.
