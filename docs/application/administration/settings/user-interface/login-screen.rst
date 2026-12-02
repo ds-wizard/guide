@@ -6,9 +6,9 @@ Use :guilabel:`Login Info` for text next to the sign-in form and :guilabel:`Side
 
 Dashboard announcements and custom menu links are configured separately under :doc:`/application/administration/settings/user-interface/dashboard-and-login-screen`.
 
-.. figure:: /_static/screenshots/5.0/settings-login-screen.png
+.. figure:: /_static/screenshots/5.1/settings-login-screen.png
     :figclass: guide-screenshot
-    :alt: Login Screen settings in DSW 5.0
+    :alt: Login Info open in Editor and Sidebar Login Info displayed in Preview, with Login Screen selected in Settings.
     :width: 760
 
     Login Screen settings.
