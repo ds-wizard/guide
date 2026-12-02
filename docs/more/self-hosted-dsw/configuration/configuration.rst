@@ -108,9 +108,11 @@ Connection settings for S3-compatible object storage, such as `Garage <https://g
 
    :type: URI
 
-    Endpoint of S3-compatible storage, e.g., ``http://host.docker.internal:9000`` in the local Garage deployment example.
+    Set this to the S3 API endpoint that both DSW services and users' browsers can reach. DSW generates signed links for document previews and downloads, so the bucket can remain private. Browsers also use this endpoint for template and locale exports.
 
-    The value must be reachable both by DSW services and by users' browsers. DSW uses this URL when creating links for document downloads, document previews, template exports, locale exports, and other stored files. For production, use a public HTTPS URL through your reverse proxy or equivalent infrastructure. For local Docker Compose testing, the Garage example publishes the S3 API on the host and uses ``host.docker.internal`` so containers and the browser can reach the same endpoint.
+    **Production:** Use an HTTPS endpoint such as ``https://storage.example.org``. For an intranet or VPN deployment, an internal hostname works if both DSW services and users' browsers can resolve and reach it.
+
+    **Local testing:** The Garage deployment example publishes the S3 API on the host at ``http://host.docker.internal:9000``. Check that the hostname resolves from both the containers and the browser.
 
 .. confval:: s3.username
 
