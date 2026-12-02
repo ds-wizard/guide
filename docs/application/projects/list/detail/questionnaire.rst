@@ -335,9 +335,9 @@ Version History
 
 When we open the :guilabel:`Version history` tab from the questionnaire menu bar we can see the list of all the changes that happened in that questionnaire. Changes are grouped by month and day, showing who made each change and when. When we delete an item from a List Question, the deletion appears as a separate entry.
 
-.. figure:: /_static/screenshots/5.0/project-history.png
+.. figure:: /_static/screenshots/5.1/project-history.png
     :figclass: guide-screenshot
-    :alt: Project history in DSW 5.0
+    :alt: Expanded version history showing the deleted list item Vltava sediment sampling pilot and its earlier saved name.
     :width: 384
 
     Project history.
