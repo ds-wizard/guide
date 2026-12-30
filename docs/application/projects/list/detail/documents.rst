@@ -46,7 +46,9 @@ Document Submission
 
     Document submission.
 
-If there are any document submission services configured for our DSW, we should be able to see :guilabel:`Submit` option when we open document menu in the document list by clicking on the triple dots. Then we choose the desired service from the list and click on :guilabel:`Submit`.
+When Document Submission is enabled, sign in as an editor or owner of the project. Open the menu (three dots) of a finished document and select :guilabel:`Submit`.
+
+Choose a service and click :guilabel:`Submit`. Only services that accept the document template version and format are listed. If the service is missing, check these settings with your administrator.
 
 We can see all the submissions for each document in the document list as well.
 

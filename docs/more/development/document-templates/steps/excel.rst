@@ -288,6 +288,8 @@ For data, there are the following subtypes possible (for ``type`` set to ``cell`
 -  ``url`` `writes URL value <https://xlsxwriter.readthedocs.io/worksheet.html#worksheet-write-url>`__ with ``url``, ``value``, and ``tip`` attributes
 -  ``rich_string`` `writes rich string <https://xlsxwriter.readthedocs.io/worksheet.html#worksheet-write-rich-string>`__ that allows formatting; for using format in the ``string_parts`` use prefix ``!fmt::`` before name of the desired format
 
+From version 5.1.5 of the document worker, a value beginning with ``=`` is written as text by default. To calculate a value, set ``subtype`` to ``formula`` and put the formula in ``value``.
+
 All options above may specify ``format`` (refer to defined format via its ``name``).
 
 .. code:: json

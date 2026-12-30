@@ -19,17 +19,22 @@ Own DSW Instance
 Deployment with Docker
 ----------------------
 
-The simplest way is to use `Docker Compose <https://docs.docker.com/compose/>`__. Requirements are just to have Docker installed, privileges for current users, and the Docker daemon started. At least basic knowledge of Docker is required.
+For a new local installation, install `Docker Compose <https://docs.docker.com/compose/>`__ and start Docker. For an existing installation, follow the :ref:`upgrade-guidelines` instead.
 
-1. Clone the `DSW Deployment Example <https://github.com/ds-wizard/dsw-deployment-example>`__ repository
-2. Check config files (described in :doc:`./configuration/configuration`)
-3. Select configuration and component images compatible with the DSW version being installed. Run DSW with Docker Compose ``docker compose up -d``
-4. After starting up, we will be able to open the Wizard in our browser on http://localhost:8080
-5. We can use ``docker compose logs`` to see the logs and ``docker compose down`` to stop all the services
+#. Clone the `DSW Deployment Example <https://github.com/ds-wizard/dsw-deployment-example>`__ and open its directory.
+#. Run ``cp example.env .env``. Review ``.env`` and ``config/application.yml`` against the :doc:`configuration reference <./configuration/configuration>`. Use images and configuration files for the same DSW release.
+#. Start the services with ``docker compose up -d``.
+#. Once the services are running, run ``./create-bucket.sh`` once to prepare storage. On Windows, run ``bash create-bucket.sh`` in Git Bash or WSL with Docker Desktop running.
+#. Open http://localhost:8080 and sign in with one of the sample accounts below. Try uploading a file and downloading a generated document.
+
+The example uses a private ``engine-wizard`` bucket for documents and a public ``plugins`` bucket for plugins. Keep the document bucket private. Both the browser and the DSW services need to reach the storage endpoint.
+
+Use ``docker compose logs`` to check the logs and ``docker compose down`` to stop the services.
 
 .. WARNING::
 
-    It is important to use latest patch version, we should monitor the documentation or join the DSW community on Discord if new hotfix releases are available.
+    Use the latest patch for your release. Check for hotfixes in the documentation or the DSW community on Discord.
+
 
 Deployment without Docker
 -------------------------

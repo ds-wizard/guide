@@ -130,7 +130,7 @@ Search for a user, add them and choose their project role. The selector shows af
 Visible by all other logged-in users
 ====================================
 
-We can enable the :guilabel:`Visible by other logged-in users` toggle to grant access without listing each user. This applies to other signed-in users. Then, we can also choose what the users can do -- **view**, **comment**, or **edit** the project. We cannot grant **owner** access this way though.
+We can enable the :guilabel:`Visible by all other logged-in users` toggle to grant access without listing each user. This applies to other signed-in users. Then, we can also choose what the users can do -- **view**, **comment**, or **edit** the project. We cannot grant **owner** access this way though.
 
 For an example project or :ref:`project template<project-templates>`, choose **view** access if other users should be able to use it without changing it.
 

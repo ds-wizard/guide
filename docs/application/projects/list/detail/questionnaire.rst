@@ -98,7 +98,7 @@ List of Items Question
 
 A list of items question has a list of items instead of a single answer. Each of the items has the same set of subquestions. For example, a list of items question asking about the project contributors where each item represents one contributor with questions about their name, role, etc.
 
-We can click on the :guilabel:`Add` button under the question to add a new item. Then, we can answer the questions for the item. If the item has a lot of questions, we can use the arrow icon in the item's top left corner to **fold/unfold** the item. We can also use :guilabel:`Expand all` and :guilabel:`Collapse all` buttons in the question menu to **fold/unfold** all items at once.
+Click :guilabel:`Add` below the question to add an item and answer its questions. Use the arrow in the top left corner of an item to fold or unfold it. When the list has at least three items, :guilabel:`Expand all` and :guilabel:`Collapse all` appear next to the list.
 
 There is a trash bin icon in the item's top right corner that we can use to **delete** the item. If there is more than one item, there are also arrow icons that we can use to **change the order** of the items.
 
@@ -205,7 +205,7 @@ Import answers
 
 Questionnaire answers can be imported from various sources using :ref:`plugins<plugins>`.
 
-If there are some project importer plugins available for the project, there is the :guilabel:`Import answers` button in the questionnaire menu bar. We can choose one of the available importer plugins there and then follow the instructions in the importer plugin window.
+If we can edit the questionnaire and a compatible importer is available, select :guilabel:`Import` in the questionnaire menu bar. Choose an importer and follow its instructions.
 
 
 .. _unanswered-questions:
@@ -265,7 +265,7 @@ Comments
 
 We sometimes want to leave comments to discuss things with our team or just reminders for ourselves. We can write comments to each question in the questionnaire. The comments can be browsed using the navigation buttons.
 
-The total number of comments in the questionnaire is visible in the :guilabel:`Comments` tab in the questionnaire menu bar. If a comment detail is opened, the number ``x/y`` indicates the current comment's position within the total number of comments.
+The badge on the :guilabel:`Comments` tab counts unresolved comments on questions that apply to the current answers. When viewing a comment, ``x/y`` shows its position in the list.
 
 The number of comments per question is indicated by the comments icon next to the question.
 
@@ -289,13 +289,13 @@ View Comments
 
 The comments control beside a question shows its unresolved comment count. Open it to read the thread or add a reply.
 
-In the questionnaire menu bar, there is also a :guilabel:`Comments` tab, showing a badge with the number of comments everywhere in the questionnaire. If we open the tab, we can see a list of questions for each chapter where there are some comments. Clicking on the question there will bring us to that question and open the comments side panel.
+Open :guilabel:`Comments` to see questions with comments grouped by chapter. Select a question to go to it and open its comments.
 
 
 Assign Comments
 ---------------
 
-We can assign comments to a specific user. This is useful when we want to ask someone to reply or when we want to assign a task to someone. We can assign a comment by clicking on the :guilabel:`Assign comment thread` button in the comment. We can also see who the comment is assigned to in the comment list.
+We can assign comments to a specific user. This is useful when we want to ask someone to reply or when we want to assign a task to someone. We can assign a comment by clicking on the :guilabel:`Assign this thread` button in the comment. We can also see who the comment is assigned to in the comment list.
 
 When a comment is assigned to a user, they are notified by an email. Comments assigned to us are also visible in the :ref:`profile<profile>`.
 
@@ -305,17 +305,17 @@ Comment Threads
 
 Comments are organized into comment threads for better clarity. We can either start a new thread or reply in an existing thread if our comment is on the same topic.
 
-When a discussion is finished, click the ✔ icon to resolve its thread. Resolved threads can be later viewed by selecting :guilabel:`View resolved comments`. They can also be reopened if needed.
+When a discussion is finished, click the ✔ icon to resolve its thread.
 
 
 Resolved Comments
 -----------------
 
-When we resolve a comment, it is not deleted but only hidden. We can see all resolved comments by selecting :guilabel:`View resolved comments` from the comments tab. We can also reopen the resolved comment if needed.
+Resolving a thread hides it. To see it again, open :guilabel:`Comments` and select :guilabel:`Show resolved`. We can reopen the thread if the discussion continues.
 
 .. note::
 
-    The :guilabel:`View resolved comments` switch is only present when there is at least one resolved comment in the questionnaire.
+    The :guilabel:`Show resolved` switch is only present when there is at least one resolved comment in the questionnaire.
 
 
 Editor Notes

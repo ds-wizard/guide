@@ -6,7 +6,7 @@ Authentication
 Open :guilabel:`Settings` → :guilabel:`Authentication` with :guilabel:`Manage Settings`.
 
 * **Registration enabled** allows users to register with an email address and password. External providers have their own registration setting.
-* **Non-admin login enabled** controls whether users other than administrators can sign in.
+* :guilabel:`Non-Admin Login` controls whether users other than administrators can sign in with a password. It does not disable OpenID sign-in.
 * **Session expiration** controls the lifetime of sign-in sessions.
 * **User email link expiration** controls the lifetime of emailed account links.
 * **Two-Factor Authentication** requires an emailed one-time code after the password. Configure its code length and expiration when enabled.
