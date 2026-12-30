@@ -29,7 +29,7 @@ In the top pane, we can see the options based on our permissions:
 - :guilabel:`Create KM editor` is a shortcut for :doc:`/application/knowledge-models/editors/create` for creating a new version.
 - :guilabel:`Fork KM` is again a shortcut for :doc:`/application/knowledge-models/editors/create` to create a fork (some more specific KM based on this one).
 - :guilabel:`Create project` is a shortcut to :doc:`/application/projects/list/create` with this KM.
-- :guilabel:`Set deprecated` or :guilabel:`Restore` for marking a KM as deprecated when we no longer want users to use it for new projects.
+- :guilabel:`Set deprecated` stops offering this version for new projects. Select :guilabel:`Restore` to make it available again.
 - :guilabel:`Set public` or :guilabel:`Set private` for changing the visibility of the KM. Public knowledge models can be viewed without signing in.
 - :guilabel:`Delete` the specific version of the KM.
 

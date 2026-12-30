@@ -55,7 +55,7 @@ Document context is an object that carries all information needed to produce a d
    * ``createdBy`` = optional original author who created the project
    * ``description`` = optional description of the project
    * ``documentTemplateUuid`` and ``formatUuid`` = optional default document template and format
-   * ``groups`` = groups with access to the project (each entry contains ``perms`` list and ``group`` object)
+   * ``groups`` = groups assigned a project role directly (each entry contains ``perms`` list and ``group`` object)
    * ``isTemplate`` = whether the project is a project template
    * ``knowledgeModelPackageUuid`` = UUID of the KM package used by the project
    * ``name`` = name of the project
@@ -63,7 +63,7 @@ Document context is an object that carries all information needed to produce a d
    * ``selectedQuestionTagUuids`` = list of UUIDs of selected question tags
    * ``sharing`` and ``visibility`` = sharing and visibility modes of the project
    * ``updatedAt`` = when the project was last updated
-   * ``users`` = users with access to the project (each entry contains ``perms`` list and ``user`` object)
+   * ``users`` = users assigned a project role directly (each entry contains a ``perms`` list and a ``user`` object). Users who have access only through a group, their role in the application or project visibility are not listed here.
    * ``uuid`` = UUID of the project
 * ``questionnaire`` = object with the content of the project or the KM editor preview
    * ``files`` = list of project files (each has ``uuid``, ``fileName``, ``fileSize``, and ``contentType``)

@@ -3,7 +3,7 @@
 Template Development Kit
 ************************
 
-Use Template Development Kit (TDK) 5.0.0 for DSW 5.0 and document context 19.0. It can maintain template metadata, fetch server content, generate test contexts, package templates and render locally with the same ``dsw-templating`` engine as the document worker.
+The examples below use the Template Development Kit (TDK) 5.1.5 with DSW 5.1 and document context 19.0. It can maintain template metadata, fetch server content, generate test contexts, package templates and render locally with the same ``dsw-templating`` engine as the document worker.
 
 Installation
 ============
@@ -12,8 +12,8 @@ Use Python 3.12 or later (below Python 4), or the compatible TDK container, and 
 
 .. code-block:: shell
 
-   pip install dsw-tdk==5.0.0
-   pip install 'dsw-tdk[all]==5.0.0'
+   pip install dsw-tdk==5.1.5
+   pip install 'dsw-tdk[all]==5.1.5'
 
 The ``all`` extra adds the optional dependencies of the ``weasyprint``, ``excel`` and ``rdflib-convert`` steps, the ``requests`` template global and the ``pandoc-docx-pagebreakpy`` filter. WeasyPrint also needs Pango, and the ``pandoc`` step needs Pandoc installed on the system.
 
@@ -21,8 +21,10 @@ If you do not have Python locally, use the `datastewardshipwizard/dsw-tdk <https
 
 .. code-block:: shell
 
-   docker run --rm datastewardshipwizard/dsw-tdk:5.0.0 --help
-   docker run --rm -v "$PWD:/home/user/my-template" datastewardshipwizard/dsw-tdk:5.0.0 verify my-template
+   docker run --rm datastewardshipwizard/dsw-tdk:5.1.5 --help
+   docker run --rm -v "$PWD:/home/user/my-template" datastewardshipwizard/dsw-tdk:5.1.5 verify my-template
+
+Before uploading an older template, check ``_tdk.files`` in ``template.json``. A wildcard such as ``*`` may include test data and rendered documents. From 5.1.4, the defaults exclude ``context.json``, ``*.context.json``, ``contexts/*.json`` and ``output/``. Check the selection before running ``dsw-tdk put``. The command lists the files as it uploads them.
 
 Configuration
 =============

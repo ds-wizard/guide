@@ -3,7 +3,7 @@
 Document Submission
 *******************
 
-If we enable the **Document Submission** feature, users will be able to see :guilabel:`Submit` option for their documents. After selecting it, they will be prompted to select a service compatible with the document where they want to submit it.
+When **Document Submission** is enabled, signed-in project editors and owners can select :guilabel:`Submit` for a finished document. The list shows only services that accept its document template, version and format.
 
 For each service, configure:
 
