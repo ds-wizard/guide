@@ -24,7 +24,7 @@ If you do not have Python locally, use the `datastewardshipwizard/dsw-tdk <https
    docker run --rm datastewardshipwizard/dsw-tdk:5.1.5 --help
    docker run --rm -v "$PWD:/home/user/my-template" datastewardshipwizard/dsw-tdk:5.1.5 verify my-template
 
-Before uploading an older template, check ``_tdk.files`` in ``template.json``. A wildcard such as ``*`` may include test data and rendered documents. From 5.1.4, the defaults exclude ``context.json``, ``*.context.json``, ``contexts/*.json`` and ``output/``. Check the selection before running ``dsw-tdk put``. The command lists the files as it uploads them.
+Before uploading an older template, check ``_tdk.files`` in ``template.json``. A wildcard such as ``*`` may include test data and rendered documents. From TDK 5.1.4, the default file patterns exclude ``context.json``, ``*.context.json``, ``contexts/*.json`` and ``output/``. Check the selection before running ``dsw-tdk put``. Use ``dsw-tdk verify`` to list the selected files.
 
 Configuration
 =============
@@ -67,8 +67,8 @@ Get a real context
 .. code-block:: shell
 
    dsw-tdk get-context --project PROJECT_UUID --output context.json
-   dsw-tdk get-context --km-editor EDITOR_UUID --output editor-context.json
-   dsw-tdk validate-context context.json editor-context.json
+   dsw-tdk get-context --km-editor EDITOR_UUID --output editor.context.json
+   dsw-tdk validate-context context.json editor.context.json
 
 Use exactly one source per get-context command. ``--event`` can select a project event when used with ``--project``. The file is saved as the server sent it. The command fails when the server's context metamodel differs from the TDK's, so use the TDK version matching the server.
 
@@ -98,9 +98,18 @@ Test with real project answers as well as generated contexts, and inspect the re
 Render and compare
 ==================
 
+For a new project created with ``dsw-tdk new .``, add a format named ``HTML Document`` with the extension ``html`` and content type ``text/html``. Accept the suggested filename. The starter file has no visible content. To show the project name, keep the line that sets ``dc`` and add this line at the end of ``src/template.html.j2``:
+
+.. code-block:: html+jinja
+
+   <h1>{{ dc.project.name|e }}</h1>
+
+Use a project context saved as ``context.json`` and open the resulting ``output/document.html`` in a browser.
+
 .. code-block:: shell
 
-   dsw-tdk render --context context.json --format "HTML Document" --output document.html
+   mkdir -p output
+   dsw-tdk render --context context.json --format "HTML Document" --output output/document.html
    dsw-tdk render --context contexts --all-formats --output output
 
 ``--format`` accepts a format's UUID or name and can be omitted if the template has only one. Both ``--context`` and ``--format`` can be repeated, and ``--context`` also accepts a directory of ``*.json`` files.
